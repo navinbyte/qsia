@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q-SIA Registration</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="icon" type="png/jpg" href="/qsia.png">
+</head>
+
+<body>
+
+    <div class="topbar">
+        <a href="/index.html">
+            <img class="logo" src="/qsia.png" alt="logo">
+        </a>
+        <h1>Q-SIA</h1>
+    </div>
+
+    <form class="formbox" action="/register" method="POST" enctype="multipart/form-data">
+
+        <label>Full Name</label>
+        <input id="name" name="name" type="text" placeholder="Enter Your Name" required>
+
+        <label>Father Name</label>
+        <input id="fname" name="fname" type="text" placeholder="Enter Father's Name" required>
+
+        <label>Mother Name</label>
+        <input id="mname" name="mname" type="text" placeholder="Enter Mother's Name" required>
+
+        <label>Class</label>
+        <select id="class" name="class" required>
+            <option value="">Select Class</option>
+            <option value="1">Class 1</option>
+            <option value="2">Class 2</option>
+            <option value="3">Class 3</option>
+            <option value="4">Class 4</option>
+            <option value="5">Class 5</option>
+            <option value="6">Class 6</option>
+            <option value="7">Class 7</option>
+            <option value="8">Class 8</option>
+            <option value="9">Class 9</option>
+            <option value="10">Class 10</option>
+        </select>
+
+        <label>Phone No.</label>
+        <input id="pnumber" name="pnumber" type="tel" pattern="[0-9]{10}" placeholder="Enter Phone Number" required>
+
+        <label>Date Of Birth</label>
+        <input id="dob" name="dob" type="date" required>
+
+        <label>Photo</label>
+        <input id="photo" name="photo" type="file" required>
+
+        <label>Username</label>
+        <input id="username" name="username" type="text" placeholder="Enter Username" required>
+
+        <label>Password</label>
+        <input id="password" name="password" type="password" placeholder="Enter Your Password" required>
+
+        <label>Confirm Password</label>
+        <input id="confirmPassword" type="password" placeholder="Re-Enter Your Password" required>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <script src="/script.js"></script>
+</body>
+
+</html>
